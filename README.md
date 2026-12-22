@@ -62,3 +62,4 @@ Most mornings start in the console, checking query logs and reading the retrieva
 Vectara is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and interface details may differ between releases.
 
 <!-- m:1ba24d455a -->
+
